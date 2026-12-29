@@ -1,0 +1,17 @@
+# Local environment and Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local datasets and generated model outputs (do not commit)
+data/*
+!data/README.md
+artifacts/
+*.pt
+*.pth
+
+# Local editor / OS files
+.DS_Store
+.vscode/
